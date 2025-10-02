@@ -225,216 +225,21 @@
     </div>
 
     <script>
-        // Teacher data with images from local folder
-        let teachers = [
-            {
-                "name": "Mr.S.Mohanraj",
-                "teacherImage": "images/mohanraj.jpeg",
-                "certificateImage": "images/23.png",
-                "awardDesc": "The Award for Academic Leadership"
-            },
-            {
-                "name": "Mr.S.Kugaraja",
-                "teacherImage": "images/kugan.jpeg",
-                "certificateImage": "images/22.png",
-                "awardDesc": "The Academic All-Rounder Award"
-            },
-            {
-                "name": "Mrs.S.Yuwarani",
-                "teacherImage": "images/yuwarani.jpeg",
-                "certificateImage": "images/1.png",
-                "awardDesc": "Platinum Award for Perfect Achievement"
-            }
-            ,
-            {
-                "name": "Mrs.P.Niraichelvan",
-                "teacherImage": "images/niraichelvan.jpeg",
-                "certificateImage": "images/3.png",
-                "awardDesc": "Platinum Award for Perfect Achievement"
-            } // 
-             ,
-            {
-                "name": "Miss.W.M.S.D.Wijekoon",
-                "teacherImage": "images/wijekoon.jpeg",
-                "certificateImage": "images/5.png",
-                "awardDesc": "Platinum Award for Perfect Achievement"
-            }
-              ,
-            {
-                "name": "Mr.S.Kugaraja",
-                "teacherImage": "images/kugan.jpeg",
-                "certificateImage": "images/6.png",
-                "awardDesc": "Platinum Award for Perfect Achievement"
-            }
-            ,
-            {
-                "name": "Mr.J.Vasanth",
-                "teacherImage": "images/vasanth.jpeg",
-                "certificateImage": "images/7.png",
-                "awardDesc": "Platinum Award for Perfect Achievement"
-            }
-
-              ,
-            {
-                "name": "Mrs.R.Devika",
-                "teacherImage": "images/devika.jpeg",
-                "certificateImage": "images/8.png",
-                "awardDesc": "Gold Award for Outstanding Excellence"
-            }
-             ,
-            {
-                "name": "Mrs.H.F.Zahra",
-                "teacherImage": "images/zahra.jpeg",
-                "certificateImage": "images/29.png",
-                "awardDesc": "Platinum Award for Perfect Achievement"
-            } //
-              ,
-            {
-                "name": "Mrs.V.Dharmasaurdani",
-                "teacherImage": "images/saurdani.jpeg", 
-                "certificateImage": "images/9.png",
-                "awardDesc": "Gold Award for Outstanding Excellence"
-            } 
-                ,
-            {
-                "name": "Mrs.V.Dharmasaurdani",
-                "teacherImage": "images/saurdani.jpeg", 
-                "certificateImage": "images/9.png",
-                "awardDesc": "Gold Award for Outstanding Excellence"
-            } 
-            ,
-            {
-                "name": "Miss.N.Menaka",
-                "teacherImage": "images/menaka.jpeg", 
-                "certificateImage": "images/11.png",
-                "awardDesc": "Gold Award for Outstanding Excellence"
-            }
-                   ,
-            {
-                "name": "Mr.M.Mayuran",
-                "teacherImage": "images/mayooran.jpeg", 
-                "certificateImage": "images/12.png",
-                "awardDesc": "Gold Award for Outstanding Excellence"
-            }
-                    ,
-            {
-                "name": "Miss.N.Menaka",
-                "teacherImage": "images/menaka.jpeg", 
-                "certificateImage": "images/13.png",
-                "awardDesc": "Gold Award for Outstanding Excellence"
-            }
-            ,
-            {
-                "name": "Mrs.G.Keerthana",
-                "teacherImage": "images/keerthana.jpeg", 
-                "certificateImage": "images/14.png",
-                "awardDesc": "Gold Award for Outstanding Excellence"
-            } 
-             ,
-            {
-                "name": "Mr.P.Niraichelavan",
-                "teacherImage": "images/niraichelvan.jpeg", 
-                "certificateImage": "images/15.png",
-                "awardDesc": "Silver Award for Meritorious Performance"
-            } 
-              ,
-            {
-                "name": "Mrs.G.Keerthana",
-                "teacherImage": "images/keerthana.jpeg", 
-                "certificateImage": "images/16.png",
-                "awardDesc": "Silver Award for Meritorious Performance"
-            }
-                 ,
-            {
-                "name": "Mr.S.Kugaraja",
-                "teacherImage": "images/kugan.jpeg", 
-                "certificateImage": "images/17.png",
-                "awardDesc": "Silver Award for Meritorious Performance"
-            }
-                  ,
-            {
-                "name": "Mrs.P.Dushyanthi",
-                "teacherImage": "images/dushyanthi.jpeg", 
-                "certificateImage": "images/18.png",
-                "awardDesc": "Certificate of Commendation"
-            }
-                    ,
-            {
-                "name": "Miss.W.M.S.D.Wijekoon",
-                "teacherImage": "images/wijekoon.jpeg", 
-                "certificateImage": "images/19.png",
-                "awardDesc": "Certificate of Commendation"
-            }
-                         ,
-            {
-                "name": "Mr.S.Kugaraja",
-                "teacherImage": "images/kugan.jpeg", 
-                "certificateImage": "images/20.png",
-                "awardDesc": "Certificate of Commendation" 
-            }
-            ,
-            {
-                "name": "Mrs.B.Vithusha",
-                "teacherImage": "images/vithusha.jpeg", 
-                "certificateImage": "images/21.png",
-                "awardDesc": "Certificate of Commendation"
-            }
-               ,
-            {
-                "name": "Mr.R.Aingaran",
-                "teacherImage": "images/ain.jpeg", 
-                "certificateImage": "images/24.png",
-                "awardDesc": "The Award for Diagnostic Excellence"
-            }
-
-                  ,
-            {
-                "name": "Mrs.A.thiruchelvi",
-                "teacherImage": "images/thiruchelvi.jpeg", 
-                "certificateImage": "images/28.png",
-                "awardDesc": "The Award for Bridge Builder"
-            }
-                 ,
-            {
-                "name": "Mrs.G.Nantharuban",
-                "teacherImage": "images/gayani.jpeg", 
-                "certificateImage": "images/27.png",
-                "awardDesc": "The Award for Diagnostic Excellence"
-            }
-                   ,
-            {
-                "name": "Mrs.J.A.Yogani",
-                "teacherImage": "images/yogani.jpeg", 
-                "certificateImage": "images/26.png",
-                "awardDesc": "The Award for Instructional Mentor"
-            }
-                     ,
-            {
-                "name": "Mrs.S.Jeyakumar",
-                "teacherImage": "images/sudeciny.jpeg", 
-                "certificateImage": "images/31.png",
-                "awardDesc": "The Pillar of Insight Award"
-            }
-                       ,
-            {
-                "name": "Mrs.R.Niranjaladevi",
-                "teacherImage": "images/niranjaladevi.jpeg", 
-                "certificateImage": "images/30.png",
-                "awardDesc": "The Pillar of Dedication Award "
-            }
-             ,
-            {
-                "name": "Mrs.S.Manoranjani",
-                "teacherImage": "images/manoranjani.jpeg", 
-                "certificateImage": "images/25.png",
-                "awardDesc": "The Pillar of Support Award"
-            }
-            
-        ];
-
+        let teachers = [];
         let currentIndex = 0;
 
+        async function loadTeachers() {
+            try {
+                const response = await fetch('teachers.json');
+                teachers = await response.json();
+                displayTeacher(currentIndex);
+            } catch (error) {
+                console.error('Error loading teacher data:', error);
+            }
+        }
+
         function displayTeacher(index) {
+            if (teachers.length === 0) return;
             const teacher = teachers[index];
             document.getElementById('teacher-name').textContent = teacher.name;
             document.getElementById('teacher-image').src = teacher.teacherImage;
@@ -454,19 +259,21 @@
         }
 
         document.getElementById('next-btn').addEventListener('click', () => {
+            if (teachers.length === 0) return;
             currentIndex = (currentIndex + 1) % teachers.length;
             displayTeacher(currentIndex);
             addTransitionEffect();
         });
 
         document.getElementById('prev-btn').addEventListener('click', () => {
+            if (teachers.length === 0) return;
             currentIndex = (currentIndex - 1 + teachers.length) % teachers.length;
             displayTeacher(currentIndex);
             addTransitionEffect();
         });
 
-        // Initialize with first teacher
-        displayTeacher(currentIndex);
+        // Initialize by loading teachers
+        loadTeachers();
     </script>
 </body>
 </html>
